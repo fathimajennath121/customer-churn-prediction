@@ -1,0 +1,13 @@
+
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Original dataset
+data/
+
+# Private environment settings
+.env
